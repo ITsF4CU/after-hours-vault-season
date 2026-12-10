@@ -1,11 +1,139 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>AFTER HOURS | Motorfest</title>
+    <link rel="stylesheet" href="CSS/main-page-min.css">
+    <link rel="stylesheet" href="CSS/components-min.css">
+    <script src="https://cdn.jsdelivr.net/npm/howler@2.2.4/dist/howler.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="misc/icons/afterhourspageicon.png">
 </head>
 <body>
-    
+    <section class="hero">
+        <div class="hero-video">
+            <video src="misc/videos/motorfest-background-1.mp4" autoplay muted playsinline loop></video>
+        </div>
+        <div class="background-mask"></div>
+        <div class="hero-content">
+            <h1>LA SEGUNDA NOCHE ESTA POR COMENZAR...</h1>
+            <span>PROXIMAMENTE</span>
+        </div>
+
+        <div class="container" id="nextSection">
+            <div class="chevron"></div>
+            <div class="chevron"></div>
+            <div class="chevron"></div>
+        </div>
+    </section>
+
+    <section class="faq-section">
+        <hr class="section-separate">
+
+        <div class="faq-container">
+            <div class="faq-description">
+                <div class="faq-description-header">
+                    <h1>AFTER HOURS</h1>
+                    <h3>PREGUNTAS FRECUENTES</h3>
+                    <div class="header-line"></div>
+                </div>
+                <div class="faq-description-box">
+                    <p>En muchas ocasiones, para disfrutar una aventura como realmente anhelamos hacerlo, debemos conocer todos los detalles de la experiencia que se nos presenta.</p>
+                    <br>
+                    <p>Estas son todas las preguntas que han surgido respecto a esta nueva temporada de Motorfest: AFTER HOURS, junto con cada una de sus respuestas.</p>
+                </div>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="faq-question-accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header" type="button" aria-expanded="false">
+                        <span class="question-title">
+                            <span class="question-number">01 .</span> ¿Qué es AFTER HOURS: VAULT SEASON?
+                        </span>
+                        <i class="ph ph-plus accordion-icon"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            <p>AFTER HOURS: Vault Season es una temporada ficticia creada por ITsF4CU para el videojuego de carreras desarrollado por Ubisoft y mejor valorado durante estos últimos años: The Crew Motorfest.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header" type="button" aria-expanded="false">
+                        <span class="question-title">
+                            <span class="question-number">02 .</span> ¿Cuál es el propósito de esta temporada?
+                        </span>
+                        <i class="ph ph-plus accordion-icon"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            <p>El propósito principal de esta temporada es presentar a AFTER HOURS: Vault Season como un evento oficial in-game, simulando una actualización real de Motorfest y creando una experiencia similar a la de una plataforma SaaS con contenido nuevo, relevante y atractivo para los más allegados al mundo de las carreras y los videojuegos.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header" type="button" aria-expanded="false">
+                        <span class="question-title">
+                            <span class="question-number">03 .</span> ¿Qué puedo esperar de estas temporadas ficticias?
+                        </span>
+                        <i class="ph ph-plus accordion-icon"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            <p>Estas temporadas ficticias traen consigo contenido de diversos tipos: tráilers (edición básica de video), diseño gráfico (presentación de contenido por medio de imágenes ilustrativas) e incluso contenido dentro del juego para todos aquellos que tengan Motorfest en sus consolas u ordenadores (diseños exclusivos ambientados en la temporada para los coches que se presentan en ella, gracias al editor integrado del juego). Habrá más contenido en el futuro.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header" type="button" aria-expanded="false">
+                        <span class="question-title">
+                            <span class="question-number">04 .</span> ¿Cuándo saldrá AFTER HOURS: Vault Season?
+                        </span>
+                        <i class="ph ph-plus accordion-icon"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            <p>Dado que AFTER HOURS: Vault Season es una recreación de la temporada que había desarrollado en The Crew 2: After Hours, la fecha de lanzamiento de esta Season aún queda indefinida. Este es un proyecto personal que quiero hacer lo mejor posible, lo más oficial posible, y de la mejor calidad posible, diferenciandolo de mi temporada original de 2024. Una vez que tenga una fecha definida, lo haré saber en mis estados de WhatsApp y mediante la actualización de esta página con una cuenta regresiva.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <button class="music-button" id="musicBtn">
+        <i class="ph ph-speaker-slash"></i>
+        <span id="musicText">Reproducir Musica</span>
+    </button>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="footer-logo">AFTER HOURS</span>
+                <p class="footer-status"><span class="status-dot"></span> ESTADO: EN DESARROLLO</p>
+            </div>
+
+            <div class="footer-credits">
+                <p>Creado y desarrollado por <strong>ITsF4CU</strong></p>
+                <p class="footer-year">© 2026 — Todos los derechos reservados</p>
+            </div>
+
+            <div class="footer-disclaimer">
+                <p>Proyecto ficticio creado por un fan. The Crew Motorfest es una marca registrada de Ubisoft Entertainment.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="JS/music-min.js"></script>
+    <script src="JS/scroll-reveal-min.js"></script>
+    <script src="JS/accordion-min.js"></script>
 </body>
 </html>
